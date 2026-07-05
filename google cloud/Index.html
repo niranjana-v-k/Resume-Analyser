@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <button id="themeBtn">🌙</button>
+
+    <div class="container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <p class="subtitle">
+            Upload or Paste your Resume and get AI Powered Suggestions
+        </p>
+
+        <div class="uploadSection">
+
+            <input type="file" id="resumeFile" accept=".txt">
+
+            <textarea
+                id="resume"
+                placeholder="Paste your Resume here..."></textarea>
+
+            <div class="bottomRow">
+
+                <span id="count">Characters : 0</span>
+
+                <button id="clearBtn">
+                    Clear
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="analyzeBtn">
+            Analyze Resume
+        </button>
+
+        <div id="loading">
+            ⏳ AI is analyzing your Resume...
+        </div>
+
+        <div class="scoreCard">
+
+            <h2>ATS Score</h2>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+            <h3 id="scoreText">
+                0 / 100
+            </h3>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Skills Detected</h3>
+
+                <div id="skills"></div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Missing Skills</h3>
+
+                <div id="missing"></div>
+
+            </div>
+
+        </div>
+
+        <div class="analysisCard">
+
+            <h2>AI Suggestions</h2>
+
+            <div id="result">
+
+                Waiting for analysis...
+
+            </div>
+
+        </div>
+
+        <button id="downloadBtn">
+            Download Report
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
